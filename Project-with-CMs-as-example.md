@@ -8,7 +8,7 @@ Usage:
 - The script will extract subscripts and suggest you to run the scripts to clone and prepare sources.
 - The script creates "telepathy-bundle" directory with projects sources and bin subdirectory with integration scripts.
 - If you rejected automatic source setup, then (in the "telepathy-bundle" directory) you need to either:
-  - Run `bin/all.sh` to setup Morse and Nonsense as TelepathyQt examples.
+  - Run `bin/all.sh` to setup both Morse and Nonsense as TelepathyQt examples.
   - Run `bin/download-morse.sh && bin/link-morse.sh && bin/cmake-morse.sh` to setup TelepathyQt with Morse and TelegramQt.
   - Run `bin/download-nonsense.sh && bin/link-nonsense.sh && bin/cmake-nonsense.sh`to setup TelepathyQt with Nonsense and QXmpp.
 - Projects directories (except telepathy-qt/examples) are not changed and are suitable for usual VCS operations.
