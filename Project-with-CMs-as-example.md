@@ -1,6 +1,6 @@
 To simplify development process, it is useful to have TelepathyQt and connection managers in a single project.
 
-Follow script can be used to integrate Morse and Nonsense connection managers as TelepathyQt examples with all needed custom libraries (TelegramQt and QXmpp) and still have all projects in different directories to keep git operations the same.
+Follow script can be used to (optionally) integrate Morse and Nonsense connection managers as TelepathyQt examples with all needed custom libraries (TelegramQt and QXmpp) and still have all projects in different directories to keep git operations the same.
 
 Usage:
 - Create a new file in the working directory (say, bundle.sh) and copy/paste the script content to the file
