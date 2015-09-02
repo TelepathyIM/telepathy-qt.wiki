@@ -210,6 +210,5 @@ Script:
     read -p "Clone and prepare sources now?" yn
     case $yn in
         [Yy]* ) bin/all.sh; break;;
-        [Nn]* ) echo "Run bin/all.sh to continue."; exit;;
         * ) echo "Run bin/all.sh to continue.";;
     esac
