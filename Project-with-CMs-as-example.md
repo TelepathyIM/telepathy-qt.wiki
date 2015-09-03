@@ -33,10 +33,19 @@ Script:
     
     SCRIPTS_DIR=$(cd "${0%/*}" && echo $PWD)
     
+    BUNDLE_URL_PREFIX="https://github.com/"
+    
+    read -p "Use ssh url for git clone (requires ssh key)?" yn
+    case $yn in
+        [Yy]* ) BUNDLE_URL_PREFIX="git@github.com:" ;;
+        * ) echo "Fallback to https urls.";;
+    esac
+    
     if [ ! -d "telepathy-qt" ]; then
-        git clone https://github.com/TelepathyQt/telepathy-qt.git
+        git clone ${BUNDLE_URL_PREFIX}TelepathyQt/telepathy-qt.git
     fi
-
+    
+    export BUNDLE_URL_PREFIX
     $SCRIPTS_DIR/download-morse.sh
     $SCRIPTS_DIR/link-morse.sh
     $SCRIPTS_DIR/cmake-morse.sh
@@ -57,12 +66,18 @@ Script:
     
     GIT_DEPTH="--depth 1"
     
-    if [ ! -d "telepathy-qt" ]; then
-        git clone git@github.com:TelepathyQt/telepathy-qt.git $GIT_DEPTH
+    URL_PREFIX=$BUNDLE_URL_PREFIX
+    
+    if [ -z "$URL_PREFIX" ]; then
+        URL_PREFIX="https://github.com/"
     fi
     
-    git clone git@github.com:TelepathyQt/telepathy-morse.git
-    git clone git@github.com:Kaffeine/telegram-qt.git
+    if [ ! -d "telepathy-qt" ]; then
+        git clone ${URL_PREFIX}TelepathyQt/telepathy-qt.git $GIT_DEPTH
+    fi
+    
+    git clone ${URL_PREFIX}TelepathyQt/telepathy-morse.git
+    git clone ${URL_PREFIX}Kaffeine/telegram-qt.git
     
     EOF
     chmod +x bin/download-morse.sh
@@ -72,12 +87,18 @@ Script:
     
     GIT_DEPTH="--depth 1"
     
-    if [ ! -d "telepathy-qt" ]; then
-        git clone git@github.com:TelepathyQt/telepathy-qt.git $GIT_DEPTH
+    URL_PREFIX=$BUNDLE_URL_PREFIX
+    
+    if [ -z "$URL_PREFIX" ]; then
+        URL_PREFIX="https://github.com/"
     fi
     
-    git clone git@github.com:TelepathyQt/telepathy-nonsense.git
-    git clone git@github.com:qxmpp-project/qxmpp.git $GIT_DEPTH
+    if [ ! -d "telepathy-qt" ]; then
+        git clone ${URL_PREFIX}TelepathyQt/telepathy-qt.git $GIT_DEPTH
+    fi
+    
+    git clone ${URL_PREFIX}TelepathyQt/telepathy-nonsense.git
+    git clone ${URL_PREFIX}qxmpp-project/qxmpp.git $GIT_DEPTH
     
     EOF
     chmod +x bin/download-nonsense.sh
@@ -209,6 +230,7 @@ Script:
     
     read -p "Clone and prepare sources now?" yn
     case $yn in
-        [Yy]* ) bin/all.sh; break;;
+        [Yy]* ) bin/all.sh ;;
         * ) echo "Run bin/all.sh to continue.";;
     esac
+
