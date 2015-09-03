@@ -58,11 +58,11 @@ Script:
     GIT_DEPTH="--depth 1"
     
     if [ ! -d "telepathy-qt" ]; then
-        git clone https://github.com/TelepathyQt/telepathy-qt.git $GIT_DEPTH
+        git clone git@github.com:TelepathyQt/telepathy-qt.git $GIT_DEPTH
     fi
     
-    git clone https://github.com/TelepathyQt/telepathy-morse.git
-    git clone https://github.com/Kaffeine/telegram-qt.git
+    git clone git@github.com:TelepathyQt/telepathy-morse.git
+    git clone git@github.com:Kaffeine/telegram-qt.git
     
     EOF
     chmod +x bin/download-morse.sh
@@ -73,11 +73,11 @@ Script:
     GIT_DEPTH="--depth 1"
     
     if [ ! -d "telepathy-qt" ]; then
-        git clone https://github.com/TelepathyQt/telepathy-qt.git $GIT_DEPTH
+        git clone git@github.com:TelepathyQt/telepathy-qt.git $GIT_DEPTH
     fi
     
-    git clone https://github.com/TelepathyQt/telepathy-nonsense.git
-    git clone https://github.com/qxmpp-project/qxmpp.git $GIT_DEPTH
+    git clone git@github.com:TelepathyQt/telepathy-nonsense.git
+    git clone git@github.com:qxmpp-project/qxmpp.git $GIT_DEPTH
     
     EOF
     chmod +x bin/download-nonsense.sh
