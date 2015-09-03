@@ -4,7 +4,7 @@ Follow script can be used to (optionally) integrate Morse and Nonsense connectio
 
 Usage:
 - Create a new file in the working directory (say, bundle.sh) and copy/paste the script content to the file
-- `chmod +x bundle.sh; ./bundle.sh` or `. bundle.sh`
+- `sh bundle.sh`
 - The script will extract subscripts and suggest you to run the scripts to clone and prepare sources.
 - The script creates "telepathy-bundle" directory with projects sources and bin subdirectory with integration scripts.
 - If you rejected automatic source setup, then (in the "telepathy-bundle" directory) you need to either:
