@@ -35,7 +35,7 @@ Script:
     
     BUNDLE_URL_PREFIX="https://github.com/"
     
-    read -p "Use ssh url for git clone (requires ssh key)?" yn
+    read -p "Use ssh url for git clone (requires ssh key)? " yn
     case $yn in
         [Yy]* ) BUNDLE_URL_PREFIX="git@github.com:" ;;
         * ) echo "Fallback to https urls.";;
@@ -228,7 +228,7 @@ Script:
     
     echo "Bundle scripts extracted."
     
-    read -p "Clone and prepare sources now?" yn
+    read -p "Clone and prepare sources now? " yn
     case $yn in
         [Yy]* ) bin/all.sh ;;
         * ) echo "Run bin/all.sh to continue.";;
