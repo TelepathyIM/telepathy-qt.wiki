@@ -109,6 +109,12 @@ Script:
     
     CM_DIR=telepathy-qt/examples/morse
     TOP_DIR=`pwd`
+
+    if [ -d "$CM_DIR" ]; then
+      echo "$CM_DIR already exists. Say 'y' to remove (and recreate)."
+      rm -rI $CM_DIR
+    fi
+
     mkdir $CM_DIR
     
     cd $CM_DIR
@@ -130,6 +136,12 @@ Script:
     
     CM_DIR=telepathy-qt/examples/nonsense
     TOP_DIR=`pwd`
+
+    if [ -d "$CM_DIR" ]; then
+      echo "$CM_DIR already exists. Say 'y' to remove (and recreate)."
+      rm -rI $CM_DIR
+    fi
+
     mkdir $CM_DIR
     
     cd $CM_DIR
