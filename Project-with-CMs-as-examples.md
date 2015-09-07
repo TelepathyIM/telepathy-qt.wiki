@@ -12,6 +12,7 @@ Usage:
   - Run `bin/download-morse.sh && bin/link-morse.sh && bin/cmake-morse.sh` to setup TelepathyQt with Morse and TelegramQt.
   - Run `bin/download-nonsense.sh && bin/link-nonsense.sh && bin/cmake-nonsense.sh`to setup TelepathyQt with Nonsense and QXmpp.
 - Projects directories (except telepathy-qt/examples) are not changed and are suitable for usual VCS operations.
+- If you added or removed source file (may be via checking out a branch), run `bin/link-<cm>.sh && bin/cmake-<cm>.sh` to apply the changes. (Manual cmake re-configuration might be required as well)
 
 Script:
 
