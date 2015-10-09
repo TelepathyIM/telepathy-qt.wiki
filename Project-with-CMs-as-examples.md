@@ -2,7 +2,7 @@ To simplify development process, it is useful to have TelepathyQt and connection
 
 Follow script can be used to (optionally) integrate Morse and Nonsense connection managers as TelepathyQt examples with all needed custom libraries (TelegramQt and QXmpp) and still have all projects in different directories to keep git operations the same.
 
-## Usage:
+### Usage:
 - Create a new file in the working directory (say, bundle.sh) and copy/paste the script content to the file
 - `sh bundle.sh`
 - The script will extract subscripts and suggest you to run the scripts to clone and prepare sources.
@@ -14,7 +14,7 @@ Follow script can be used to (optionally) integrate Morse and Nonsense connectio
 - Projects directories (except telepathy-qt/examples) are not changed and are suitable for usual VCS operations.
 - If you added or removed source file (may be via checking out a branch), run `bin/link-<cm>.sh && bin/cmake-<cm>.sh` to apply the changes. (Manual cmake re-configuration might be required as well)
 
-## Script:
+### Script:
 
     #!/bin/sh
     
