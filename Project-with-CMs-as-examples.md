@@ -232,7 +232,8 @@ Follow script can be used to (optionally) integrate Morse and Nonsense connectio
     echo "add_subdirectory(qxmpp)" >> CMakeLists.txt
     
     cd qxmpp
-    wget https://raw.githubusercontent.com/pol51/QXMPP-CMake/master/CMakeLists.txt
+    # wget https://raw.githubusercontent.com/pol51/QXMPP-CMake/master/CMakeLists.txt
+    curl --silent --remote-name https://raw.githubusercontent.com/pol51/QXMPP-CMake/master/CMakeLists.txt
     
     echo "remove_definitions(-DQT_NO_CAST_FROM_ASCII)" >> CMakeLists.txt
     
