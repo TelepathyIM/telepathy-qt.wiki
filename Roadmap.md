@@ -106,8 +106,8 @@ Difficulty: Arbitrary, as there is a number of sub-features
  
 ## 3 Telepathy Qt API
 ### 3.1 Service-side
-Issues:
-- [Delayed DBus answer](https://github.com/TelepathyIM/telepathy-qt/issues/5)
+#### Delayed DBus answer
+Issue: [Delayed DBus answer](https://github.com/TelepathyIM/telepathy-qt/issues/5)
 
 ### 3.2 Client-side
 
@@ -120,16 +120,75 @@ Develop a declarative API
 ## 5. Connection managers
 
 ### 5.1 Telegram
-https://github.com/TelepathyIM/telepathy-morse
+[telepathy-morse](https://github.com/TelepathyIM/telepathy-morse)
+
+Status: limited by Telepathy.
+
+Backend: [TelegramQt](https://github.com/Kaffeine/telegram-qt)
+
+Backend status: Based on old protocol (layer 45), the next-generation version is at the beginning of development.
+
+Supported features:
+- Avatars
+- Group chats and channels
+- Two-step authorization
+- Broadcasts
+
+Hard issues:
+- Telepathy/[Dialogs](21-dialogs) support
+- TelepathyQt/[Delayed D-Bus answer](delayed-dbus-answer) support
 
 ### 5.2 XMPP
-https://github.com/TelepathyIM/telepathy-nonsense
+[telepathy-nonsense](https://github.com/TelepathyIM/telepathy-nonsense)
+
+Status: stagnation
+
+Backend: [QXmpp](https://github.com/qxmpp-project/qxmpp)
+
+Backend status: stagnation
+
+Supported features:
+- Avatars
+- Group chat
+- File Transfer
 
 ### 5.3 Matrix
-https://github.com/TelepathyIM/telepathy-tank
+[telepathy-tank](https://github.com/TelepathyIM/telepathy-tank)
+
+Status: Uprising
+
+Backend: [QMatrixClient](https://github.com/QMatrixClient/libqmatrixclient)
+
+Backend status: Active development (lack some features)
+
+Supported features:
+- Nothing
+
+Hard issues:
+- TelepathyQt/Improved [Room](22-rooms) support
 
 ### 5.4 GSM
-https://github.com/TelepathyIM/telepathy-ofono
+[telepathy-ofono](https://github.com/TelepathyIM/telepathy-ofono)
+
+Status: Stagnation
+
+Backend: a fork of [ofono-qt](https://launchpad.net/ofono-qt).
+
+Backend status: Effectively dead
+
+Hard issues:
+- Research the option to rebase the CM on [libqofono](https://git.merproject.org/mer-core/libqofono)
+- Everything is hard
+
+> Jolla developed libqofono (ignored exists ofono-qt), but maintains glib-based telepathy-ring. Canonical used libqofono (from mer) for UI, but developed a brand-new telepathy-ofono, based on the old ofono-qt with a plan to port it to libqofono at some time. This is how we ended up with two (glib and Qt) telepathy connection managers and two qt bindings for Ofono.
 
 ### 5.5 SIP
-https://github.com/resiprocate/resiprocate/tree/master/apps/telepathy
+[telepathy-resiprocate](https://github.com/resiprocate/resiprocate/tree/master/apps/telepathy)
+
+Status: Stagnation
+
+Backend: resiprocate (same repo).
+
+Backend status: Active development
+
+Developed during GSoC 2016. 
