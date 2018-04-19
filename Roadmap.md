@@ -138,7 +138,7 @@ Develop a declarative API
 ## 5. Connection managers
 
 ### 5.1 Telegram
-[telepathy-morse](https://github.com/TelepathyIM/telepathy-morse)
+Repository: [telepathy-morse](https://github.com/TelepathyIM/telepathy-morse)
 
 Status: limited by Telepathy.
 
@@ -157,7 +157,7 @@ Hard issues:
 - TelepathyQt/[Delayed D-Bus answer](delayed-dbus-answer) support
 
 ### 5.2 XMPP
-[telepathy-nonsense](https://github.com/TelepathyIM/telepathy-nonsense)
+Repository: [telepathy-nonsense](https://github.com/TelepathyIM/telepathy-nonsense)
 
 Status: stagnation
 
@@ -171,7 +171,7 @@ Supported features:
 - File Transfer
 
 ### 5.3 Matrix
-[telepathy-tank](https://github.com/TelepathyIM/telepathy-tank)
+Repository: [telepathy-tank](https://github.com/TelepathyIM/telepathy-tank)
 
 Status: uprising
 
@@ -186,7 +186,7 @@ Hard issues:
 - TelepathyQt/Improved [Room](22-rooms) support
 
 ### 5.4 GSM
-[telepathy-ofono](https://github.com/TelepathyIM/telepathy-ofono)
+Repository: [telepathy-ofono](https://github.com/TelepathyIM/telepathy-ofono)
 
 Status: stagnation
 
@@ -205,7 +205,7 @@ Hard issues:
 This is how we ended up with two (glib and Qt) telepathy connection managers and two qt bindings for Ofono.
 
 ### 5.5 SIP
-[telepathy-resiprocate](https://github.com/resiprocate/resiprocate/tree/master/apps/telepathy)
+Repository: [telepathy-resiprocate](https://github.com/resiprocate/resiprocate/tree/master/apps/telepathy)
 
 Status: stagnation
 
