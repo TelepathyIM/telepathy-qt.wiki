@@ -54,7 +54,7 @@ Difficulty: 6/10
 
 The task is to implement an interface complementary for Contacts but we also should keep in mind Dialogs and try to minimize the code
 
-Related: [Dialogs](21-dialogs)
+Related: [Dialogs](#21-dialogs)
 
 ### 2.3 Service-side history
 Issue: https://github.com/TelepathyIM/telepathy-spec/issues/1
@@ -69,7 +69,7 @@ Difficulty: 6/10
 ### 2.5 Notifications API
 Issue: https://github.com/TelepathyIM/telepathy-spec/issues/4
 
-Related: [Dialogs](21-dialogs)
+Related: [Dialogs](#21-dialogs)
 
 ### 2.6 Forwarded messages
 Issue: https://github.com/TelepathyIM/telepathy-spec/issues/16
@@ -134,7 +134,7 @@ Develop a declarative API
 - Drop message mime info on received
 
 #### Fragmentation story s01e01
-> KDE decided to rapidly develop stuff and they [did](11-libtpdebuggerqt) [not](https://github.com/KDE/ktp-common-internals/tree/master/KTp/Models) [contribute](https://github.com/KDE/ktp-common-internals/tree/master/otr-proxy) to TelepathyQt.
+> KDE decided to rapidly develop stuff and they [did](#11-libtpdebuggerqt) [not](https://github.com/KDE/ktp-common-internals/tree/master/KTp/Models) [contribute](https://github.com/KDE/ktp-common-internals/tree/master/otr-proxy) to TelepathyQt.
 
 
 ### 4.3 Sailfish OS client
@@ -162,8 +162,8 @@ Supported features:
 - Broadcasts
 
 Hard issues:
-- Telepathy/[Dialogs](21-dialogs) support
-- TelepathyQt/[Delayed D-Bus answer](delayed-dbus-answer) support
+- Telepathy/[Dialogs](#21-dialogs) support
+- TelepathyQt/[Delayed D-Bus answer](#delayed-dbus-answer) support
 
 ### 5.2 XMPP
 Repository: [telepathy-nonsense](https://github.com/TelepathyIM/telepathy-nonsense)
@@ -192,7 +192,7 @@ Supported features:
 - Nothing
 
 Hard issues:
-- TelepathyQt/Improved [Room](22-rooms) support
+- TelepathyQt/Improved [Room](#22-rooms) support
 
 ### 5.4 GSM
 Repository: [telepathy-ofono](https://github.com/TelepathyIM/telepathy-ofono)
