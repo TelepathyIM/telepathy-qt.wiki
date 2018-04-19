@@ -155,7 +155,7 @@ Supported features:
 ### 5.3 Matrix
 [telepathy-tank](https://github.com/TelepathyIM/telepathy-tank)
 
-Status: Uprising
+Status: uprising
 
 Backend: [QMatrixClient](https://github.com/QMatrixClient/libqmatrixclient)
 
@@ -170,11 +170,11 @@ Hard issues:
 ### 5.4 GSM
 [telepathy-ofono](https://github.com/TelepathyIM/telepathy-ofono)
 
-Status: Stagnation
+Status: stagnation
 
 Backend: a fork of [ofono-qt](https://launchpad.net/ofono-qt).
 
-Backend status: Effectively dead
+Backend status: effectively dead
 
 Hard issues:
 - Research the option to rebase the CM on [libqofono](https://git.merproject.org/mer-core/libqofono)
@@ -185,10 +185,10 @@ Hard issues:
 ### 5.5 SIP
 [telepathy-resiprocate](https://github.com/resiprocate/resiprocate/tree/master/apps/telepathy)
 
-Status: Stagnation
+Status: stagnation
 
 Backend: resiprocate (same repo).
 
-Backend status: Active development
+Backend status: in active development
 
 Developed during GSoC 2016. 
