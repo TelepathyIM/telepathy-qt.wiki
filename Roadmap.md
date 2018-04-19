@@ -147,7 +147,7 @@ Status: limited by Telepathy.
 
 Backend: [TelegramQt](https://github.com/Kaffeine/telegram-qt)
 
-Backend status: Based on old protocol (layer 45), the next-generation version is at the beginning of development.
+Backend status: buggy, based on old protocol (layer 45); the next-generation version is at the beginning of development.
 
 Supported features:
 - Avatars
