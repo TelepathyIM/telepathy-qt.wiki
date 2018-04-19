@@ -1,0 +1,135 @@
+# Telepathy development map
+
+## 1. Debugging tools
+
+### libTpDebuggerQt
+
+libTpDebuggerQt is a library to implement a Telepathy debug messages monitor based on [spec](https://telepathy.freedesktop.org/spec/Debug.html). The lib can base on [KTP Debugger](https://github.com/KDE/ktp-common-internals/tree/master/tools/debugger)
+
+#### What is wrong with KTp Debugger?
+* It does not detect services "on the fly"
+* It shows only connected CMs
+* It hardcodes mission control
+* It shows the same service as many times, as the service registered on the bus
+* It doesn't have QML UI
+* It mixes logic and widget
+* It looks like a part of KTp, but actually it does not depend on KTp
+
+#### Subtasks
+1. Extract logic from the (widget-based) ui
+1. Reimplement service detection, so the debugger would be able to monitor all processes with exposed Debug interface
+1. Implement a widget-based GUI for desktop
+1. Reimplement KTP Debugger ontop of the new classes
+1. Add a message model for QML
+1. Implement a QQC2-based UI for mobile devices
+1. Implement a Silica-based UI for Sailfish OS
+
+#### Frontends
+* Pure Qt
+* KTP Debugger (ported to this lib)
+* QML-based debugger for Plasma Phone
+* QML-based debugger for Sailfish OS
+
+### C++/Qt-based replacement for Bustle
+
+## 2. Telepathy specification
+
+### 2.1 Dialogs
+
+Issue: https://github.com/TelepathyIM/telepathy-spec/issues/6
+
+Difficulty: 6/10
+
+### 2.2 Rooms 
+
+Code: https://github.com/TelepathyIM/telepathy-qt/tree/wip_room
+
+Difficulty: 6/10
+
+The task is to implement an interface complementary for Contacts but we also should keep in mind Dialogs and try to minimize the code
+
+Related: dialogs
+
+### 2.3 Service-side history
+Issue: https://github.com/TelepathyIM/telepathy-spec/issues/1
+
+Difficulty: 8/10
+
+### 2.4 Multimedia messages
+Issue: https://github.com/TelepathyIM/telepathy-spec/issues/7
+
+Difficulty: 6/10
+
+### 2.5 Notifications API
+Issue: https://github.com/TelepathyIM/telepathy-spec/issues/4
+
+Related: dialogs
+
+### 2.6 Forwarded messages
+Issue: https://github.com/TelepathyIM/telepathy-spec/issues/16
+
+Difficulty: 2/10
+
+### 2.7 Message reply
+Issue: https://github.com/TelepathyIM/telepathy-spec/issues/20
+
+Difficulty: 2/10
+
+### 2.8 Peer picture API
+Issue: https://github.com/TelepathyIM/telepathy-spec/issues/18
+
+Difficulty: 4/10
+
+### 2.9 Channel FileList API
+Issue: https://github.com/TelepathyIM/telepathy-spec/issues/19
+
+Difficulty: 4/10
+
+
+### 2.10 One time password API
+Issue: https://github.com/TelepathyIM/telepathy-qt/issues/6
+
+Difficulty: 4/10
+
+Relevant for [Telegram](https://telegram.org/blog/sessions-and-2-step-verification)
+
+### 2.11 Active Sessions control API
+
+Difficulty: 4/10
+
+Relevant for [Telegram](https://telegram.org/blog/sessions-and-2-step-verification) and [Matrix](https://matrix.org/speculator/spec/HEAD/client_server/unstable.html#device-management)
+
+### 2.12 Message draft API
+Issue: https://github.com/TelepathyIM/telepathy-spec/issues/15
+
+Difficulty: Arbitrary, as there is a number of sub-features
+ 
+## 3 Telepathy Qt API
+### 3.1 Service-side
+Issues:
+- [Delayed DBus answer](https://github.com/TelepathyIM/telepathy-qt/issues/5)
+
+### 3.2 Client-side
+
+Develop a declarative API
+
+## 4. Clients
+
+### 4.1 Brain IM
+
+## 5. Connection managers
+
+### 5.1 Telegram
+https://github.com/TelepathyIM/telepathy-morse
+
+### 5.2 XMPP
+https://github.com/TelepathyIM/telepathy-nonsense
+
+### 5.3 Matrix
+https://github.com/TelepathyIM/telepathy-tank
+
+### 5.4 GSM
+https://github.com/TelepathyIM/telepathy-ofono
+
+### 5.5 SIP
+https://github.com/resiprocate/resiprocate/tree/master/apps/telepathy
