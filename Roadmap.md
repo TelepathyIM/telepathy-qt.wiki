@@ -110,7 +110,7 @@ Difficulty: Arbitrary, as there is a number of sub-features:
 
 See also: [Connection_Interface_StoredMessages](https://git.merproject.org/mer-core/commhistory-daemon/blob/master/src/TpExtensions/Connection_Interface_StoredMessages.xml)
  
-## 3 Telepathy Qt API
+## 3. Telepathy Qt API
 ### 3.1 Service-side
 #### Delayed DBus answer
 Issue: [Delayed DBus answer](https://github.com/TelepathyIM/telepathy-qt/issues/5)
