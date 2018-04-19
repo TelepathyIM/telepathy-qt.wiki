@@ -107,6 +107,8 @@ Difficulty: Arbitrary, as there is a number of sub-features:
 - All message parts draft (+attachment)
 - Client-side storage
 - Server-side storage with synchronization
+
+See also: [Connection_Interface_StoredMessages](https://git.merproject.org/mer-core/commhistory-daemon/blob/master/src/TpExtensions/Connection_Interface_StoredMessages.xml)
  
 ## 3 Telepathy Qt API
 ### 3.1 Service-side
@@ -132,8 +134,9 @@ Develop a declarative API
 ### 4.3 Sailfish OS client
 
 #### Fragmentation story s01e02
-> Nokia developed libcommhistory instead of contribution to the upstream libraries.
-> Jolla hardcoded MMS and voicecall support for telepathy-ring
+> Nokia developed a [spec](https://git.merproject.org/mer-core/commhistory-daemon/blob/master/src/TpExtensions/Connection_Interface_StoredMessages.xml) and an external library [libcommhistory](https://git.merproject.org/mer-core/libcommhistory) for message-logging instead of contribution to the upstream libraries.
+
+> Jolla hardcoded multimedia messages (MMS) and voicecall support for telepathy-ring; the client doesn't work good with other CMs.
 
 ## 5. Connection managers
 
