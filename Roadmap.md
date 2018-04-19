@@ -102,7 +102,11 @@ Relevant for [Telegram](https://telegram.org/blog/sessions-and-2-step-verificati
 ### 2.12 Message draft API
 Issue: https://github.com/TelepathyIM/telepathy-spec/issues/15
 
-Difficulty: Arbitrary, as there is a number of sub-features
+Difficulty: Arbitrary, as there is a number of sub-features:
+- Plain-text draft
+- All message parts draft (+attachment)
+- Client-side storage
+- Server-side storage with synchronization
  
 ## 3 Telepathy Qt API
 ### 3.1 Service-side
@@ -116,6 +120,20 @@ Develop a declarative API
 ## 4. Clients
 
 ### 4.1 Brain IM
+
+### 4.2 KDE Telepathy
+
+- Drop message mime info on received
+
+#### Fragmentation story s01e01
+> KDE decided to rapidly develop stuff and they [did](11-libtpdebuggerqt) [not](https://github.com/KDE/ktp-common-internals/tree/master/KTp/Models) [contribute](https://github.com/KDE/ktp-common-internals/tree/master/otr-proxy) to TelepathyQt.
+
+
+### 4.3 Sailfish OS client
+
+#### Fragmentation story s01e02
+> Nokia developed libcommhistory instead of contribution to the upstream libraries.
+> Jolla hardcoded MMS and voicecall support for telepathy-ring
 
 ## 5. Connection managers
 
@@ -180,7 +198,11 @@ Hard issues:
 - Research the option to rebase the CM on [libqofono](https://git.merproject.org/mer-core/libqofono)
 - Everything is hard
 
-> Jolla developed libqofono (ignored exists ofono-qt), but maintains glib-based telepathy-ring. Canonical used libqofono (from mer) for UI, but developed a brand-new telepathy-ofono, based on the old ofono-qt with a plan to port it to libqofono at some time. This is how we ended up with two (glib and Qt) telepathy connection managers and two qt bindings for Ofono.
+#### Fragmentation story s01e03
+
+> Jolla started to develop libqofono (despite of the exists ofono-qt), but maintains glib-based telepathy-ring. Canonical uses libqofono (from mer) for UI, but developed a brand-new telepathy-ofono, based on the old ofono-qt with a plan to port it to libqofono at some time. 
+
+This is how we ended up with two (glib and Qt) telepathy connection managers and two qt bindings for Ofono.
 
 ### 5.5 SIP
 [telepathy-resiprocate](https://github.com/resiprocate/resiprocate/tree/master/apps/telepathy)
