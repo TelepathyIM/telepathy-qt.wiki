@@ -2,7 +2,7 @@
 
 ## 1. Debugging tools
 
-### libTpDebuggerQt
+### 1.1 libTpDebuggerQt
 
 libTpDebuggerQt is a library to implement a Telepathy debug messages monitor based on [spec](https://telepathy.freedesktop.org/spec/Debug.html). The lib can base on [KTP Debugger](https://github.com/KDE/ktp-common-internals/tree/master/tools/debugger)
 
@@ -30,7 +30,7 @@ libTpDebuggerQt is a library to implement a Telepathy debug messages monitor bas
 * QML-based debugger for Plasma Phone
 * QML-based debugger for Sailfish OS
 
-### C++/Qt-based replacement for Bustle
+### 1.2 C++/Qt-based replacement for Bustle
 
 ## 2. Telepathy specification
 
