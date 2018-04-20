@@ -1,7 +1,7 @@
 # Telepathy development map
 
 1. [Debugging tools](#1-debugging-tools)
-2. [Telepathy specification](#2-telepathy-specification)
+2. [Specification](#2-specification)
 3. [Telepathy Qt API](#3-telepathy-qt-api)
 4. [Clients](#4-clients)
 5. [Connection managers](#5-connection-managers)
@@ -38,7 +38,7 @@ libTpDebuggerQt is a library to implement a Telepathy debug messages monitor bas
 
 ### 1.2 C++/Qt-based replacement for Bustle
 
-## 2. Telepathy specification
+## 2. Specification
 
 ### 2.1 Dialogs
 
