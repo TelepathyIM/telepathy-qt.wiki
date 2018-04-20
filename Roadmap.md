@@ -33,7 +33,7 @@ libTpDebuggerQt is a library to implement a Telepathy debug messages monitor bas
 #### Frontends
 * Pure Qt
 * KTP Debugger (ported to this lib)
-* QML-based debugger for Plasma Phone
+* QML-based debugger for Plasma Mobile
 * QML-based debugger for Sailfish OS
 
 ### 1.2 C++/Qt-based replacement for Bustle
