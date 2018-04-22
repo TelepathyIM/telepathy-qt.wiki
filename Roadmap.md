@@ -139,7 +139,7 @@ Develop a declarative API
 
 ### 4.3 Sailfish OS client
 
-The is very rudimentary. Most importantly, it does not support group chat at all.
+The client is very rudimentary. Most importantly, it does not support group chat at all.
 
 #### Fragmentation story s01e02
 > Nokia developed a [spec](https://git.merproject.org/mer-core/commhistory-daemon/blob/master/src/TpExtensions/Connection_Interface_StoredMessages.xml) and an external library [libcommhistory](https://git.merproject.org/mer-core/libcommhistory) for message-logging instead of contribution to the upstream libraries.
