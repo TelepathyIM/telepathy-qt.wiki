@@ -128,6 +128,9 @@ Develop a declarative API
 ## 4. Clients
 
 ### 4.1 Brain IM
+Repository: [brain-im](https://github.com/TelepathyIM/brain-im)
+
+Status: very initial development
 
 ### 4.2 KDE Telepathy
 
