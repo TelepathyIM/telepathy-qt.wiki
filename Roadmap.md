@@ -38,6 +38,12 @@ libTpDebuggerQt is a library to implement a Telepathy debug messages monitor bas
 
 ### 1.2 C++/Qt-based replacement for Bustle
 
+#### What is Bustle
+
+https://blogs.gnome.org/wjjt/2008/11/13/bustle-a-d-bus-activity-charting-tool/
+
+https://willthompson.co.uk/bustle/0.4.0-video.webm
+
 ## 2. Specification
 
 ### 2.1 Dialogs
