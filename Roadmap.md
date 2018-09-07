@@ -44,6 +44,12 @@ https://blogs.gnome.org/wjjt/2008/11/13/bustle-a-d-bus-activity-charting-tool/
 
 https://willthompson.co.uk/bustle/0.4.0-video.webm
 
+#### QDBusMonitor (the replacement project)
+
+Repository: [qdbusmonitor](https://github.com/minlexx/qdbusmonitor)
+
+Status: initial development
+
 ## 2. Specification
 
 ### 2.1 Dialogs
@@ -164,7 +170,7 @@ Status: limited by Telepathy.
 
 Backend: [TelegramQt](https://github.com/Kaffeine/telegram-qt)
 
-Backend status: buggy, based on old protocol (layer 45); the next-generation version is at the beginning of development.
+Backend status: buggy, based on old protocol (layer 45); the ['next'](https://github.com/Kaffeine/telegram-qt/tree/next) branch is under heavy development (layer 72 with MTProto v2, but so far implemented only authorization with or without {proxy, password, DC migration}).
 
 Supported features:
 - Avatars
@@ -197,10 +203,10 @@ Status: uprising
 
 Backend: [QMatrixClient](https://github.com/QMatrixClient/libqmatrixclient)
 
-Backend status: Active development (lack some features)
+Backend status: Initial development (lack some features)
 
 Supported features:
-- Nothing
+- Trivial text messaging
 
 Hard issues:
 - TelepathyQt/Improved [Room](#22-rooms) support
