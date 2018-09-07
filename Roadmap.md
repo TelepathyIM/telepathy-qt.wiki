@@ -203,7 +203,7 @@ Status: uprising
 
 Backend: [QMatrixClient](https://github.com/QMatrixClient/libqmatrixclient)
 
-Backend status: Initial development (lack some features)
+Backend status: Active development (lack some features)
 
 Supported features:
 - Trivial text messaging
