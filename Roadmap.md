@@ -151,7 +151,6 @@ Status: very initial development
 #### Fragmentation story s01e01
 > KDE decided to rapidly develop stuff and they [did](#11-libtpdebuggerqt) [not](https://github.com/KDE/ktp-common-internals/tree/master/KTp/Models) [contribute](https://github.com/KDE/ktp-common-internals/tree/master/otr-proxy) to TelepathyQt.
 
-
 ### 4.3 Sailfish OS client
 
 The client is very rudimentary. Most importantly, it does not support group chat at all.
@@ -160,6 +159,10 @@ The client is very rudimentary. Most importantly, it does not support group chat
 > Nokia developed a [spec](https://git.merproject.org/mer-core/commhistory-daemon/blob/master/src/TpExtensions/Connection_Interface_StoredMessages.xml) and an external library [libcommhistory](https://git.merproject.org/mer-core/libcommhistory) for message-logging instead of contribution to the upstream libraries.
 
 > Jolla hardcoded multimedia messages (MMS) and voicecall support for telepathy-ring; the client doesn't work good with other CMs.
+
+### 4.4 Ubuntu Messaging App
+
+Repository: [messaging-app](https://github.com/ubports/messaging-app)
 
 ## 5. Connection managers
 
