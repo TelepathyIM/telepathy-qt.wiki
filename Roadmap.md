@@ -212,7 +212,7 @@ Hard issues:
 - TelepathyQt/Improved [Room](#22-rooms) support
 
 ### 5.4 GSM
-Repository: [telepathy-ofono](https://github.com/TelepathyIM/telepathy-ofono)
+Repository: [telepathy-ofono](https://github.com/ubports/telepathy-ofono)
 
 Status: stagnation
 
