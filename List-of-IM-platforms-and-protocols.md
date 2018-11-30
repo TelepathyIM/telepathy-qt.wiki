@@ -1,14 +1,12 @@
-## XMPP
-
-Also known as Jabber
+## XMPP (Jabber)
 
 Telepathy CM: [telepathy-gabble](https://github.com/TelepathyIM/telepathy-glib) (glib), [telepathy-nonsense](https://github.com/TelepathyIM/telepathy-nonsense) (Qt)
 
-## Telegram
+## Telegram (MTProto)
 
 Telepathy CM: [telepathy-morse](https://github.com/TelepathyIM/telepathy-morse) (Qt)
 
-## Matrix
+## Matrix (Riot)
 
 Telepathy CM: [telepathy-tank](https://github.com/TelepathyIM/telepathy-tank) (Qt)
 
@@ -16,17 +14,26 @@ Telepathy CM: [telepathy-tank](https://github.com/TelepathyIM/telepathy-tank) (Q
 
 Telepathy CM: [telepathy-idle](https://github.com/TelepathyIM/telepathy-idle) (glib)
 
+## Gitter
+
+Telepathy CM: not planned
+
+## Slack
+
+Telepathy CM: not planned
+
+## Tox
+
+Telepathy CM: not planned
+
+## VK.com
+
+Telepathy CM: not planned
+
 ## Rocket.Chat
 
 Telepathy CM: not planned
 
-### Languages
-Server: JavaScript + Meteor
-
-Client: React Native, Java (Android), Swift (iOS), js/Electron (desktops)
-
 ## Briar
 
 Telepathy CM: not planned
-
-Peer to peer, Java
