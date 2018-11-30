@@ -32,7 +32,7 @@ A typical Connection class definition starts like this:
         <Name>Connection(const QDBusConnection &dbusConnection,
                 const QString &cmName, const QString &protocolName,
                 const QVariantMap &parameters);
-        ~<Name>Connection();
+        ~<Name>Connection() override;
         
         static Tp::AvatarSpec getAvatarSpec();
         static Tp::SimpleStatusSpecMap getSimpleStatusSpecMap();
