@@ -19,7 +19,7 @@ Reference project layout:
 ## Code style
 It is recommended to follow Qt/KDE coding conventions.
 
-## Common patterns in connection manager source code
+## Common patterns in the source code
 
 ### Connection class
 
