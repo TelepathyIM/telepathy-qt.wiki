@@ -34,6 +34,10 @@ Telepathy CM: not planned
 
 Telepathy CM: not planned
 
+## Discord
+
+Telepathy CM: not planned
+
 ## Briar
 
 Telepathy CM: not planned
