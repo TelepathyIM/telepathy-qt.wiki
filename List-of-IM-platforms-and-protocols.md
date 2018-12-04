@@ -1,6 +1,6 @@
 ## XMPP (Jabber)
 
-Telepathy CM: [telepathy-gabble](https://github.com/TelepathyIM/telepathy-glib) (glib), [telepathy-nonsense](https://github.com/TelepathyIM/telepathy-nonsense) (Qt)
+Telepathy CM: [telepathy-nonsense](https://github.com/TelepathyIM/telepathy-nonsense) (Qt), [telepathy-gabble](https://github.com/TelepathyIM/telepathy-glib) (glib)
 
 ## Telegram (MTProto)
 
@@ -16,28 +16,28 @@ Telepathy CM: [telepathy-idle](https://github.com/TelepathyIM/telepathy-idle) (g
 
 ## Gitter
 
-Telepathy CM: not planned
+Telepathy CM: does not exist
 
 ## Slack
 
-Telepathy CM: not planned
+Telepathy CM: does not exist
 
 ## Tox
 
-Telepathy CM: not planned
+Telepathy CM: [telepathy-poison](telepathy-poison) (Vala)
 
 ## VK.com
 
-Telepathy CM: not planned
+Telepathy CM: does not exist
 
 ## Rocket.Chat
 
-Telepathy CM: not planned
+Telepathy CM: does not exist
 
 ## Discord
 
-Telepathy CM: not planned
+Telepathy CM: does not exist
 
 ## Briar
 
-Telepathy CM: not planned
+Telepathy CM: does not exist
