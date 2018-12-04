@@ -13,4 +13,4 @@ Bustle can open a log previously saved in pcap format.
 
 ## See also
 
-[Debug tools development](https://github.com/TelepathyIM/telepathy-qt/wiki/Roadmap#1-debugging-tools)
+[Debug tools roadmap](https://github.com/TelepathyIM/telepathy-qt/wiki/Roadmap#1-debugging-tools)
