@@ -10,7 +10,7 @@
 
 ### 1.1 libTpDebuggerQt
 
-libTpDebuggerQt is a library to implement a Telepathy debug messages monitor based on [spec](https://telepathy.freedesktop.org/spec/Debug.html). The lib can base on [KTP Debugger](https://github.com/KDE/ktp-common-internals/tree/master/tools/debugger)
+libTpDebuggerQt is a library to implement a Telepathy debug messages monitor based on [spec](https://telepathy.freedesktop.org/spec/Debug.html). The lib can base on [KTp Debugger](https://github.com/KDE/ktp-common-internals/tree/master/tools/debugger)
 
 #### What is wrong with KTp Debugger?
 * It does not detect services "on the fly"
@@ -22,10 +22,10 @@ libTpDebuggerQt is a library to implement a Telepathy debug messages monitor bas
 * It looks like a part of KTp, but actually it does not depend on KTp
 
 #### Subtasks
-1. Extract logic from the (widget-based) ui
+1. Extract logic from the (widget-based) UI
 1. Reimplement service detection, so the debugger would be able to monitor all processes with exposed Debug interface
 1. Implement a widget-based GUI for desktop
-1. Reimplement KTP Debugger ontop of the new classes
+1. Reimplement KTp Debugger on top of the new classes
 1. Add a message model for QML
 1. Implement a QQC2-based UI for mobile devices
 1. Implement a Silica-based UI for Sailfish OS
@@ -158,7 +158,7 @@ The client is very rudimentary. Most importantly, it does not support group chat
 #### Fragmentation story s01e02
 > Nokia developed a [spec](https://git.merproject.org/mer-core/commhistory-daemon/blob/master/src/TpExtensions/Connection_Interface_StoredMessages.xml) and an external library [libcommhistory](https://git.merproject.org/mer-core/libcommhistory) for message-logging instead of contribution to the upstream libraries.
 
-> Jolla hardcoded multimedia messages (MMS) and voicecall support for telepathy-ring; the client doesn't work good with other CMs.
+> Jolla hardcoded multimedia messages (MMS) and voice call support for telepathy-ring; the client doesn't work well with other CMs.
 
 ### 4.4 Ubuntu Messaging App
 
@@ -229,7 +229,7 @@ Hard issues:
 
 #### Fragmentation story s01e03
 
-> Jolla started to develop libqofono (despite of the exists ofono-qt), but maintains glib-based telepathy-ring. Canonical uses libqofono (from mer) for UI, but developed a brand-new telepathy-ofono, based on the old ofono-qt with a plan to port it to libqofono at some time. 
+> Jolla started to develop libqofono (despite the exists ofono-qt) but maintains glib-based telepathy-ring. Canonical uses libqofono (from MER) for UI, but developed a brand-new telepathy-ofono, based on the old ofono-qt with a plan to port it to libqofono at some time. 
 
 This is how we ended up with two (glib and Qt) telepathy connection managers and two qt bindings for Ofono.
 
