@@ -10,3 +10,7 @@ KDE Telepathy has ```ktp-debugger``` application to get debug output from a runn
 ### Bustle
 
 Bustle can open a log previously saved in pcap format.
+
+## See also
+
+[Debug tools development] (https://github.com/TelepathyIM/telepathy-qt/wiki/Roadmap#1-debugging-tools)
