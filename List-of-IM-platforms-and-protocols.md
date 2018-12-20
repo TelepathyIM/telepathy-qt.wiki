@@ -30,6 +30,10 @@ Telepathy CM: [telepathy-poison](telepathy-poison) (Vala)
 
 Telepathy CM: does not exist
 
+## Mattermost
+
+Telepathy CM: does not exist
+
 ## Rocket.Chat
 
 Telepathy CM: does not exist
