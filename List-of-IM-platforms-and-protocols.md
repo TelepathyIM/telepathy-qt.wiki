@@ -1,3 +1,6 @@
+## GSM
+Telepathy CM: [telepathy-ofono](https://github.com/ubports/telepathy-ofono) (Qt), [telepathy-ring](https://git.merproject.org/mer-core/telepathy-ring) (glib)
+
 ## XMPP (Jabber)
 
 Telepathy CM: [telepathy-nonsense](https://github.com/TelepathyIM/telepathy-nonsense) (Qt), [telepathy-gabble](https://github.com/TelepathyIM/telepathy-glib) (glib)
