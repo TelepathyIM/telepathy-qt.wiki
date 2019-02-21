@@ -1,0 +1,1 @@
+## Sailfish OS Messaging stack
