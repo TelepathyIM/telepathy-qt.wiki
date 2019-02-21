@@ -2,7 +2,7 @@
 
 ### Open source part
 * [nemo-qml-plugin-contacts](https://git.merproject.org/mer-core/nemo-qml-plugin-contacts/)
-* [licontacts](https://git.merproject.org/mer-core/libcontacts) provides a contact cache and various helper functions (`Seaside` classes). Should be merged to nemo-qml-plugin-contacts.
+* [libcontacts](https://git.merproject.org/mer-core/libcontacts) provides a contact cache and various helper functions (`Seaside` classes). Should be merged to nemo-qml-plugin-contacts.
 * [libcommhistory](https://git.merproject.org/mer-core/libcommhistory)
 * [commhistory-daemon](https://git.merproject.org/mer-core/commhistory-daemon)
 * [contactsd](https://git.merproject.org/mer-core/contactsd) is a daemon used to fetch contacts information from various sources and add them to tracker.
