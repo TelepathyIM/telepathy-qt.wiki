@@ -192,12 +192,13 @@ Status: stagnation
 
 Backend: [QXmpp](https://github.com/qxmpp-project/qxmpp)
 
-Backend status: stagnation
+Backend status: Slow development
 
 Supported features:
 - Avatars
 - Group chat
 - File Transfer
+- ?Carbon messages?
 
 ### 5.3 Matrix
 Repository: [telepathy-tank](https://github.com/TelepathyIM/telepathy-tank)
