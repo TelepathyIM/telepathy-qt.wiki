@@ -171,21 +171,17 @@ Repository: [messaging-app](https://github.com/ubports/messaging-app)
 ### 5.1 Telegram
 Repository: [telepathy-morse](https://github.com/TelepathyIM/telepathy-morse)
 
-Status: limited by Telepathy.
+Status: In development
 
 Backend: [TelegramQt](https://github.com/Kaffeine/telegram-qt)
 
-Backend status: buggy, based on old protocol (layer 45); the ['next'](https://github.com/Kaffeine/telegram-qt/tree/next) branch is under heavy development (layer 72 with MTProto v2, but so far implemented only authorization with or without {proxy, password, DC migration}).
+Backend status: Active development (lack basic features)
 
 Supported features:
-- Avatars
-- Group chats and channels
 - Two-step authorization
-- Broadcasts
 
 Hard issues:
-- Telepathy/[Dialogs](#21-dialogs) support
-- TelepathyQt/[Delayed D-Bus answer](#delayed-dbus-answer) support
+- [Delayed D-Bus answer](#delayed-dbus-answer), [Dialogs](#21-dialogs) support
 
 ### 5.2 XMPP
 Repository: [telepathy-nonsense](https://github.com/TelepathyIM/telepathy-nonsense)
@@ -215,7 +211,7 @@ Supported features:
 - Trivial text messaging
 
 Hard issues:
-- TelepathyQt/Improved [Room](#22-rooms) support
+- Improved [Room](#22-rooms) support
 
 ### 5.4 GSM
 Repository: [telepathy-ofono](https://github.com/ubports/telepathy-ofono)
