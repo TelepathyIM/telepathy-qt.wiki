@@ -153,7 +153,9 @@ Status: very initial development
 
 ### 4.3 Sailfish OS client
 
-The client is very rudimentary. Most importantly, it does not support group chat at all.
+The client uses own logging daemon and does not support group chat at all.
+
+See [Sailfish OS](https://github.com/TelepathyIM/telepathy-qt/wiki/Sailfish-OS#sailfish-os-messaging-stack) page for details.
 
 #### Fragmentation story s01e02
 > Nokia developed a [spec](https://git.merproject.org/mer-core/commhistory-daemon/blob/master/src/TpExtensions/Connection_Interface_StoredMessages.xml) and an external library [libcommhistory](https://git.merproject.org/mer-core/libcommhistory) for message-logging instead of contribution to the upstream libraries.
