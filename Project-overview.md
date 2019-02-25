@@ -1,4 +1,4 @@
-# Telepathy Project Overview
+# Telepathy Project Roadmap and Overview
 
 1. [Debugging tools](#1-debugging-tools)
 2. [Specification](#2-specification)
