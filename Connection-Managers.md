@@ -13,7 +13,7 @@ Supported features:
 - Two-step authorization
 
 Hard issues:
-- [Delayed D-Bus answer](#delayed-dbus-answer), [Dialogs](#21-dialogs) support
+- [Delayed D-Bus answer](https://github.com/TelepathyIM/telepathy-qt/issues/5), [Dialogs](https://github.com/TelepathyIM/telepathy-qt/wiki/Specification-TODO-list#dialogs) support
 
 ## XMPP
 Repository: [telepathy-nonsense](https://github.com/TelepathyIM/telepathy-nonsense)
@@ -43,7 +43,7 @@ Supported features:
 - Trivial text messaging
 
 Hard issues:
-- Improved [Room](#22-rooms) support
+- Improved [Room](https://github.com/TelepathyIM/telepathy-qt/wiki/Specification-TODO-list#rooms) support
 
 ## GSM
 Repository: [telepathy-ofono](https://github.com/ubports/telepathy-ofono)
