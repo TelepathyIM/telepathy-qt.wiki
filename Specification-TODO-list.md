@@ -13,7 +13,7 @@ Difficulty: 6/10
 
 The task is to implement an interface complementary for Contacts but we also should keep in mind Dialogs and try to minimize the code
 
-Related: [Dialogs](#21-dialogs)
+Related: [Dialogs](#dialogs)
 
 ## Service-side history
 Issue: https://github.com/TelepathyIM/telepathy-spec/issues/1
@@ -28,7 +28,7 @@ Difficulty: 6/10
 ## Notifications API
 Issue: https://github.com/TelepathyIM/telepathy-spec/issues/4
 
-Related: [Dialogs](#21-dialogs)
+Related: [Dialogs](#dialogs)
 
 ## Forwarded messages
 Issue: https://github.com/TelepathyIM/telepathy-spec/issues/16
