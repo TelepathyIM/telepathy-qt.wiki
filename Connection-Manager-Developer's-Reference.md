@@ -48,7 +48,7 @@ A typical Connection class definition starts like this:
 
 ## Feature check list
 
-Possible features (including trivial things):
+Possible Connection Manager features (including trivial things):
 * Contact presence
 * [Contact alias](https://telepathy.freedesktop.org/spec/Connection_Interface_Aliasing.html) (first/last name)
 * Contact avatars
@@ -57,8 +57,9 @@ Possible features (including trivial things):
 * Text messaging (group chat)
 * Chat state (typing status)
 * File Transfers
-* Option to set own avatar
-* Option to set own alias
-* Option to set own contact info
-* Option to add a contact
-* Option to create a group chat
+* Registration (a user can create a new account via Telepathy)
+* An option to add a contact
+* An option to create a group chat
+* An option to set own avatar
+* An option to set own alias
+* An option to set own contact info
