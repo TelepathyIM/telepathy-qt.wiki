@@ -1,6 +1,6 @@
-## libTpDebuggerQt
+## Telepathy Debugger
 
-libTpDebuggerQt is a library to implement a Telepathy debug messages monitor based on [spec](https://telepathy.freedesktop.org/spec/Debug.html). The lib can base on [KTp Debugger](https://github.com/KDE/ktp-common-internals/tree/master/tools/debugger)
+The plan is to develop libTpDebuggerQt — a backend for Telepathy debug messages monitor based on [spec](https://telepathy.freedesktop.org/spec/Debug.html). The lib can base on [KTp Debugger](https://github.com/KDE/ktp-common-internals/tree/master/tools/debugger)
 
 #### What is wrong with KTp Debugger?
 * It does not detect services "on the fly"
