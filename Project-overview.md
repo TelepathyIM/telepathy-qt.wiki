@@ -50,7 +50,7 @@ Repository: [qdbusmonitor](https://github.com/minlexx/qdbusmonitor)
 
 Status: initial development
 
-## 2. Specification
+## 2. Specification TODO list
 
 ### 2.1 Dialogs
 
