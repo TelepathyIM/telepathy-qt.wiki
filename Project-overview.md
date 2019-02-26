@@ -1,7 +1,7 @@
 # Telepathy Project Roadmap and Overview
 
 1. [Debugging tools](#1-debugging-tools)
-2. [Specification](#2-specification)
+2. [Specification TODO list](#2-specification-todo-list)
 3. [Telepathy Qt API](#3-telepathy-qt-api)
 4. [Clients](#4-clients)
 5. [Connection managers](#5-connection-managers)
