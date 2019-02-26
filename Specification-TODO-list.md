@@ -1,6 +1,4 @@
 
-## Specification TODO list
-
 ### Dialogs
 
 Issue: https://github.com/TelepathyIM/telepathy-spec/issues/6
