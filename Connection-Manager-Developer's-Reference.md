@@ -45,3 +45,20 @@ A typical Connection class definition starts like this:
     
         QStringList inspectHandles(uint handleType, const Tp::UIntList &handles, Tp::DBusError *error);
         Tp::UIntList requestHandles(uint handleType, const QStringList &identifiers, Tp::DBusError *error);
+
+## Feature check list
+
+Possible features (including trivial things):
+* Contact presence
+* [Contact alias](https://telepathy.freedesktop.org/spec/Connection_Interface_Aliasing.html) (first/last name)
+* Contact avatars
+* [Contact info](https://telepathy.freedesktop.org/spec/Connection_Interface_Contact_Info.html) (names, phone)
+* Text messaging (1-1 chat)
+* Text messaging (group chat)
+* Chat state (typing status)
+* File Transfers
+* Option to set own avatar
+* Option to set own alias
+* Option to set own contact info
+* Option to add a contact
+* Option to create a group chat
