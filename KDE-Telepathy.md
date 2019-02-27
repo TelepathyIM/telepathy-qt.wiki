@@ -1,14 +1,15 @@
 ## KDE Telepathy Messaging stack
 
 ### Dependencies
-* [libaccounts-glib](https://git.merproject.org/mer-core/libaccounts-glib)
-* [libaccounts-qt](https://git.merproject.org/mer-core/libaccounts-qt5) (libaccounts-glib wrapper)
-* [libsignon](https://git.merproject.org/mer-core/libsignon)
+* libaccounts-glib
+* libaccounts-qt (libaccounts-glib wrapper)
+* libsignon
+* kaccounts-integration ("Administer web accounts for the sites and services across the Plasma desktop")
 
 ### Must have components
-* ktp-accounts-kcm
-* ktp-kded-module provides basic workspace integration
 * ktp-common-internals
+* ktp-kded-module provides basic workspace integration
+* ktp-accounts-kcm
 * ktp-auth-handler
 
 ### Base components
