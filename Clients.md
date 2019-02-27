@@ -2,8 +2,10 @@
 
 - Multimedia support is totally failed: the client drops message mime info on received.
 
+See [KDE Telepathy](https://github.com/TelepathyIM/telepathy-qt/wiki/KDE-Telepathy) for details.
+
 #### Fragmentation story s01e01
-> KDE decided to rapidly develop stuff and they [did](#11-libtpdebuggerqt) [not](https://github.com/KDE/ktp-common-internals/tree/master/KTp/Models) [contribute](https://github.com/KDE/ktp-common-internals/tree/master/otr-proxy) to TelepathyQt.
+> KDE decided to rapidly develop stuff and they [did](https://github.com/TelepathyIM/telepathy-qt/wiki/Debugging-tools#what-is-wrong-with-ktp-debugger) [not](https://github.com/KDE/ktp-common-internals/tree/master/KTp/Models) [contribute](https://github.com/KDE/ktp-common-internals/tree/master/otr-proxy) to TelepathyQt.
 
 ## Sailfish OS client
 
