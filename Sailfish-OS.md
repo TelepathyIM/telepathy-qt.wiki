@@ -5,6 +5,7 @@
 ### Account settings
 
 * [telegram](https://github.com/Kaffeine/sailfish-settings-accounts-extensions-telegram)
+* [matrix](https://github.com/a-andreyev/sailfish-settings-accounts-extensions-matrix)
 
 ## Sailfish OS Messaging stack
 
