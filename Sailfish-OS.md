@@ -1,4 +1,4 @@
-## Recommended Connection Managers (optimized for work on SFOS)
+## Recommended Connection Managers (optimized for SFOS)
 
 ## Extra stuff
 
