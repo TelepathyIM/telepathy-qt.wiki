@@ -1,3 +1,11 @@
+## Recommended Connection Managers (optimized for work on SFOS)
+
+## Extra stuff
+
+### Account settings
+
+* [telegram](https://github.com/Kaffeine/sailfish-settings-accounts-extensions-telegram)
+
 ## Sailfish OS Messaging stack
 
 ### Open source part
