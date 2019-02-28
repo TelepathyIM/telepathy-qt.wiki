@@ -17,7 +17,7 @@ Reference project layout:
     COPYING
 
 ## Code style
-It is recommended to follow Qt/KDE coding conventions.
+It is recommended to follow the [KDE/Qt coding conventions](https://techbase.kde.org/Policies/Frameworks_Coding_Style).
 
 ## Common patterns in the source code
 
