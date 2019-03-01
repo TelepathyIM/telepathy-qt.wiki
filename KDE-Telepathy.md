@@ -1,3 +1,10 @@
+## Content
+1. [Messaging stack](#KDE-Telepathy-Messaging-stack)
+   * [Dependencies](#Dependencies)
+   * [Base components](#Base-components)
+   * [Extra components](#Extra-components)
+1. [Links](#Links)
+
 ## KDE Telepathy Messaging stack
 
 ### Dependencies
@@ -19,7 +26,7 @@
 * ktp-filetransfer-handler
 * ktp-approver notifies about new channels
 
-### Extras
+### Extra components
 * ktp-call-ui
 * ktp-contact-runner
 * ktp-desktop-applets
