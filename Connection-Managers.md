@@ -55,7 +55,7 @@ Backend: a fork of [ofono-qt](https://launchpad.net/ofono-qt).
 Backend status: effectively dead
 
 Hard issues:
-- Research the option to rebase the CM on [libqofono](https://git.merproject.org/mer-core/libqofono)
+- Research the option to rebase the CM on [libqofono](https://github.com/sailfishos/libqofono)
 - Everything is hard
 
 #### Fragmentation story s01e03
