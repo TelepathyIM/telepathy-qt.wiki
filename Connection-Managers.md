@@ -50,7 +50,7 @@ Repository: [telepathy-ofono](https://github.com/ubports/telepathy-ofono)
 
 Status: stagnation
 
-Backend: a fork of [ofono-qt](https://launchpad.net/ofono-qt).
+Backend: a fork of [ofono-qt](https://launchpad.net/ofono-qt) (repo: [Kaffeine](https://github.com/Kaffeine/libofono-qt))
 
 Backend status: effectively dead
 
